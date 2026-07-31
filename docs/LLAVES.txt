@@ -1,0 +1,196 @@
+﻿PK|tbl_AceptacionesLegales|PK_AceptacionesLegales|ale_id_formulario
+PK|tbl_Agencias|PK_Agencias|agc_id
+PK|tbl_AsesoresComerciales|PK_AsesoresComerciales|ase_id
+PK|tbl_CanalesNotificacion|PK_CanalesNotificacion|cno_id
+PK|tbl_Ciudades|PK_Ciudades|ciu_id
+PK|tbl_Clientes|PK_Clientes|cli_id
+PK|tbl_CondicionesElectricas|PK_CondicionesElectricas|cel_id_sitio_instalacion
+PK|tbl_CondicionesFisicas|PK_CondicionesFisicas|cfi_id_sitio_instalacion
+PK|tbl_DiasFeriados|PK_DiasFeriados|dfe_id
+PK|tbl_DiasSemana|PK_DiasSemana|dse_id
+PK|tbl_DisponibilidadHorario|PK_DisponibilidadHorario|dho_id
+PK|tbl_EmpresasDistribuidoras|PK_EmpresasDistribuidoras|edi_id
+PK|tbl_EstadosFormulario|PK_EstadosFormulario|efo_id
+PK|tbl_EstadosNotificacion|PK_EstadosNotificacion|eno_id
+PK|tbl_EstadosReporte|PK_EstadosReporte|ere_id
+PK|tbl_Formularios|PK_Formularios|frm_id
+PK|tbl_Fotos|PK_Fotos|fot_id
+PK|tbl_FranjasHorarias|PK_FranjasHorarias|fho_id
+PK|tbl_HistorialEstadosFormulario|PK_HistorialEstadosFormulario|hef_id
+PK|tbl_LogisticaVisita|PK_LogisticaVisita|lvi_id_formulario
+PK|tbl_MarcasCargador|PK_MarcasCargador|mca_id
+PK|tbl_ModelosVehiculo|PK_ModelosVehiculo|mve_id
+PK|tbl_Notificaciones|PK_Notificaciones|ntf_id
+PK|tbl_PotenciasCargador|PK_PotenciasCargador|pca_id
+PK|tbl_Provincias|PK_Provincias|prv_id
+PK|tbl_Recordatorios|PK_Recordatorios|rec_id
+PK|tbl_ReportesDatoIncorrecto|PK_ReportesDatoIncorrecto|rdi_id
+PK|tbl_Roles|PK_Roles|rol_id
+PK|tbl_SitiosInstalacion|PK_SitiosInstalacion|sit_id
+PK|tbl_TextosLegales|PK_TextosLegales|tle_id
+PK|tbl_TiposCargador|PK_TiposCargador|tca_id
+PK|tbl_TiposConector|PK_TiposConector|tcn_id
+PK|tbl_TiposDocumentoIdentidad|PK_TiposDocumentoIdentidad|tdi_id
+PK|tbl_TiposFase|PK_TiposFase|tfa_id
+PK|tbl_TiposFoto|PK_TiposFoto|tfo_id
+PK|tbl_TiposInmueble|PK_TiposInmueble|tin_id
+PK|tbl_TiposNotificacion|PK_TiposNotificacion|tno_id
+PK|tbl_TiposParqueo|PK_TiposParqueo|tpq_id
+PK|tbl_Usuarios|PK_Usuarios|usr_id
+PK|tbl_Vehiculos|PK_Vehiculos|veh_id
+UQ|tbl_Agencias|UQ_Agencias_Nombre|agc_nombre
+UQ|tbl_AsesoresComerciales|UQ_AsesoresComerciales_Correo|ase_correo_electronico
+UQ|tbl_AsesoresComerciales|UQ_AsesoresComerciales_UsuarioId|ase_id_usuario
+UQ|tbl_CanalesNotificacion|UQ_CanalesNotificacion_Nombre|cno_nombre
+UQ|tbl_Ciudades|UQ_Ciudades_Provincia_Nombre|ciu_id_provincia,ciu_nombre
+UQ|tbl_Clientes|UQ_Clientes_Documento|cli_id_tipo_documento_identidad,cli_numero_documento
+UQ|tbl_DiasFeriados|UQ_DiasFeriados_Fecha|dfe_fecha
+UQ|tbl_DiasSemana|UQ_DiasSemana_Nombre|dse_nombre
+UQ|tbl_DisponibilidadHorario|UQ_DisponibilidadHorario_Formulario_Dia_Franja|dho_id_formulario,dho_id_dia_semana,dho_id_franja_horaria
+UQ|tbl_EstadosFormulario|UQ_EstadosFormulario_Nombre|efo_nombre
+UQ|tbl_EstadosNotificacion|UQ_EstadosNotificacion_Nombre|eno_nombre
+UQ|tbl_EstadosReporte|UQ_EstadosReporte_Nombre|ere_nombre
+UQ|tbl_Formularios|UQ_Formularios_Token|frm_token
+UQ|tbl_Formularios|UQ_Formularios_IdVehiculo|frm_id_vehiculo
+UQ|tbl_FranjasHorarias|UQ_FranjasHorarias_Nombre|fho_nombre
+UQ|tbl_MarcasCargador|UQ_MarcasCargador_Nombre|mca_nombre
+UQ|tbl_ModelosVehiculo|UQ_ModelosVehiculo_Nombre|mve_nombre
+UQ|tbl_PotenciasCargador|UQ_PotenciasCargador_ValorKw|pca_valor_kw
+UQ|tbl_Provincias|UQ_Provincias_Nombre|prv_nombre
+UQ|tbl_Roles|UQ_Roles_Nombre|rol_nombre
+UQ|tbl_SitiosInstalacion|UQ_SitiosInstalacion_Formulario_Orden|sit_id_formulario,sit_orden
+UQ|tbl_TextosLegales|UQ_TextosLegales_Tipo_Version|tle_tipo_texto,tle_version
+UQ|tbl_TiposCargador|UQ_TiposCargador_Modelo|tca_modelo
+UQ|tbl_TiposConector|UQ_TiposConector_Nombre|tcn_nombre
+UQ|tbl_TiposDocumentoIdentidad|UQ_TiposDocumentoIdentidad_Nombre|tdi_nombre
+UQ|tbl_TiposFase|UQ_TiposFase_Nombre|tfa_nombre
+UQ|tbl_TiposFoto|UQ_TiposFoto_Nombre|tfo_nombre
+UQ|tbl_TiposInmueble|UQ_TiposInmueble_Nombre|tin_nombre
+UQ|tbl_TiposNotificacion|UQ_TiposNotificacion_Nombre|tno_nombre
+UQ|tbl_TiposParqueo|UQ_TiposParqueo_Nombre|tpq_nombre
+UQ|tbl_Usuarios|UQ_Usuarios_Correo|usr_correo_electronico
+UQ|tbl_Usuarios|UQ_Usuarios_NombreUsuario|usr_nombre_usuario
+UQ|tbl_Vehiculos|UQ_Vehiculos_Vin|veh_vin
+IX|tbl_Ciudades|IX_Ciudades_IdProvincia|ciu_id_provincia
+IX|tbl_DisponibilidadHorario|IX_DisponibilidadHorario_IdFormulario|dho_id_formulario
+IX|tbl_EmpresasDistribuidoras|IX_EmpresasDistribuidoras_IdProvincia|edi_id_provincia
+IX|tbl_Formularios|IX_Formularios_IdEstadoFormulario|frm_id_estado_formulario
+IX|tbl_Formularios|IX_Formularios_IdAsesorComercial|frm_id_asesor_comercial
+IX|tbl_Fotos|IX_Fotos_IdSitioInstalacion|fot_id_sitio_instalacion
+IX|tbl_Fotos|IX_Fotos_IdTipoFoto|fot_id_tipo_foto
+IX|tbl_HistorialEstadosFormulario|IX_HistorialEstadosFormulario_IdFormulario|hef_id_formulario
+IX|tbl_Notificaciones|IX_Notificaciones_IdFormulario|ntf_id_formulario
+IX|tbl_Notificaciones|IX_Notificaciones_IdAsesorComercial|ntf_id_asesor_comercial
+IX|tbl_Recordatorios|IX_Recordatorios_IdFormulario_FechaEnvio|rec_id_formulario,rec_fecha_envio
+IX|tbl_ReportesDatoIncorrecto|IX_ReportesDatoIncorrecto_IdFormulario|rdi_id_formulario
+IX|tbl_ReportesDatoIncorrecto|IX_ReportesDatoIncorrecto_IdEstadoReporte|rdi_id_estado_reporte
+IX|tbl_SitiosInstalacion|IX_SitiosInstalacion_IdFormulario|sit_id_formulario
+IX|tbl_Vehiculos|IX_Vehiculos_IdCliente|veh_id_cliente
+IX|tbl_Vehiculos|IX_Vehiculos_IdAsesorVenta|veh_id_asesor_venta
+IX|tbl_Vehiculos|IX_Vehiculos_IdAgencia|veh_id_agencia
+FK|tbl_AceptacionesLegales|FK_AceptacionesLegales_Formularios|ale_id_formulario|->|tbl_Formularios|frm_id|DEL:CASCADE
+FK|tbl_AceptacionesLegales|FK_AceptacionesLegales_TextoDatos|ale_id_texto_legal_datos|->|tbl_TextosLegales|tle_id|DEL:NO_ACTION
+FK|tbl_AceptacionesLegales|FK_AceptacionesLegales_TextoMetros|ale_id_texto_legal_metros|->|tbl_TextosLegales|tle_id|DEL:NO_ACTION
+FK|tbl_Agencias|FK_Agencias_UsuarioCreacion|agc_id_usuario_creacion|->|tbl_Usuarios|usr_id|DEL:NO_ACTION
+FK|tbl_Agencias|FK_Agencias_UsuarioModificacion|agc_id_usuario_modificacion|->|tbl_Usuarios|usr_id|DEL:NO_ACTION
+FK|tbl_AsesoresComerciales|FK_AsesoresComerciales_UsuarioCreacion|ase_id_usuario_creacion|->|tbl_Usuarios|usr_id|DEL:NO_ACTION
+FK|tbl_AsesoresComerciales|FK_AsesoresComerciales_UsuarioModificacion|ase_id_usuario_modificacion|->|tbl_Usuarios|usr_id|DEL:NO_ACTION
+FK|tbl_AsesoresComerciales|FK_AsesoresComerciales_Usuarios|ase_id_usuario|->|tbl_Usuarios|usr_id|DEL:NO_ACTION
+FK|tbl_Ciudades|FK_Ciudades_Provincias|ciu_id_provincia|->|tbl_Provincias|prv_id|DEL:NO_ACTION
+FK|tbl_Ciudades|FK_Ciudades_UsuarioCreacion|ciu_id_usuario_creacion|->|tbl_Usuarios|usr_id|DEL:NO_ACTION
+FK|tbl_Ciudades|FK_Ciudades_UsuarioModificacion|ciu_id_usuario_modificacion|->|tbl_Usuarios|usr_id|DEL:NO_ACTION
+FK|tbl_Clientes|FK_Clientes_TiposDocumentoIdentidad|cli_id_tipo_documento_identidad|->|tbl_TiposDocumentoIdentidad|tdi_id|DEL:NO_ACTION
+FK|tbl_Clientes|FK_Clientes_UsuarioCreacion|cli_id_usuario_creacion|->|tbl_Usuarios|usr_id|DEL:NO_ACTION
+FK|tbl_Clientes|FK_Clientes_UsuarioModificacion|cli_id_usuario_modificacion|->|tbl_Usuarios|usr_id|DEL:NO_ACTION
+FK|tbl_CondicionesElectricas|FK_CondicionesElectricas_EmpresasDistribuidoras|cel_id_empresa_distribuidora|->|tbl_EmpresasDistribuidoras|edi_id|DEL:NO_ACTION
+FK|tbl_CondicionesElectricas|FK_CondicionesElectricas_SitiosInstalacion|cel_id_sitio_instalacion|->|tbl_SitiosInstalacion|sit_id|DEL:CASCADE
+FK|tbl_CondicionesFisicas|FK_CondicionesFisicas_SitiosInstalacion|cfi_id_sitio_instalacion|->|tbl_SitiosInstalacion|sit_id|DEL:CASCADE
+FK|tbl_CondicionesFisicas|FK_CondicionesFisicas_TiposParqueo|cfi_id_tipo_parqueo|->|tbl_TiposParqueo|tpq_id|DEL:NO_ACTION
+FK|tbl_DiasFeriados|FK_DiasFeriados_UsuarioCreacion|dfe_id_usuario_creacion|->|tbl_Usuarios|usr_id|DEL:NO_ACTION
+FK|tbl_DiasFeriados|FK_DiasFeriados_UsuarioModificacion|dfe_id_usuario_modificacion|->|tbl_Usuarios|usr_id|DEL:NO_ACTION
+FK|tbl_DisponibilidadHorario|FK_DisponibilidadHorario_DiasSemana|dho_id_dia_semana|->|tbl_DiasSemana|dse_id|DEL:NO_ACTION
+FK|tbl_DisponibilidadHorario|FK_DisponibilidadHorario_Formularios|dho_id_formulario|->|tbl_Formularios|frm_id|DEL:CASCADE
+FK|tbl_DisponibilidadHorario|FK_DisponibilidadHorario_FranjasHorarias|dho_id_franja_horaria|->|tbl_FranjasHorarias|fho_id|DEL:NO_ACTION
+FK|tbl_EmpresasDistribuidoras|FK_EmpresasDistribuidoras_Provincias|edi_id_provincia|->|tbl_Provincias|prv_id|DEL:NO_ACTION
+FK|tbl_EmpresasDistribuidoras|FK_EmpresasDistribuidoras_UsuarioCreacion|edi_id_usuario_creacion|->|tbl_Usuarios|usr_id|DEL:NO_ACTION
+FK|tbl_EmpresasDistribuidoras|FK_EmpresasDistribuidoras_UsuarioModificacion|edi_id_usuario_modificacion|->|tbl_Usuarios|usr_id|DEL:NO_ACTION
+FK|tbl_Formularios|FK_Formularios_AsesoresComerciales|frm_id_asesor_comercial|->|tbl_AsesoresComerciales|ase_id|DEL:NO_ACTION
+FK|tbl_Formularios|FK_Formularios_EstadosFormulario|frm_id_estado_formulario|->|tbl_EstadosFormulario|efo_id|DEL:NO_ACTION
+FK|tbl_Formularios|FK_Formularios_UsuarioCreacion|frm_id_usuario_creacion|->|tbl_Usuarios|usr_id|DEL:NO_ACTION
+FK|tbl_Formularios|FK_Formularios_Vehiculos|frm_id_vehiculo|->|tbl_Vehiculos|veh_id|DEL:NO_ACTION
+FK|tbl_Fotos|FK_Fotos_SitiosInstalacion|fot_id_sitio_instalacion|->|tbl_SitiosInstalacion|sit_id|DEL:CASCADE
+FK|tbl_Fotos|FK_Fotos_TiposFoto|fot_id_tipo_foto|->|tbl_TiposFoto|tfo_id|DEL:NO_ACTION
+FK|tbl_HistorialEstadosFormulario|FK_HistorialEstadosFormulario_EstadosFormulario|hef_id_estado_formulario|->|tbl_EstadosFormulario|efo_id|DEL:NO_ACTION
+FK|tbl_HistorialEstadosFormulario|FK_HistorialEstadosFormulario_Formularios|hef_id_formulario|->|tbl_Formularios|frm_id|DEL:NO_ACTION
+FK|tbl_HistorialEstadosFormulario|FK_HistorialEstadosFormulario_Usuarios|hef_id_usuario|->|tbl_Usuarios|usr_id|DEL:NO_ACTION
+FK|tbl_LogisticaVisita|FK_LogisticaVisita_Formularios|lvi_id_formulario|->|tbl_Formularios|frm_id|DEL:CASCADE
+FK|tbl_MarcasCargador|FK_MarcasCargador_UsuarioCreacion|mca_id_usuario_creacion|->|tbl_Usuarios|usr_id|DEL:NO_ACTION
+FK|tbl_MarcasCargador|FK_MarcasCargador_UsuarioModificacion|mca_id_usuario_modificacion|->|tbl_Usuarios|usr_id|DEL:NO_ACTION
+FK|tbl_ModelosVehiculo|FK_ModelosVehiculo_UsuarioCreacion|mve_id_usuario_creacion|->|tbl_Usuarios|usr_id|DEL:NO_ACTION
+FK|tbl_ModelosVehiculo|FK_ModelosVehiculo_UsuarioModificacion|mve_id_usuario_modificacion|->|tbl_Usuarios|usr_id|DEL:NO_ACTION
+FK|tbl_Notificaciones|FK_Notificaciones_AsesoresComerciales|ntf_id_asesor_comercial|->|tbl_AsesoresComerciales|ase_id|DEL:NO_ACTION
+FK|tbl_Notificaciones|FK_Notificaciones_CanalesNotificacion|ntf_id_canal_notificacion|->|tbl_CanalesNotificacion|cno_id|DEL:NO_ACTION
+FK|tbl_Notificaciones|FK_Notificaciones_EstadosNotificacion|ntf_id_estado_notificacion|->|tbl_EstadosNotificacion|eno_id|DEL:NO_ACTION
+FK|tbl_Notificaciones|FK_Notificaciones_Formularios|ntf_id_formulario|->|tbl_Formularios|frm_id|DEL:NO_ACTION
+FK|tbl_Notificaciones|FK_Notificaciones_TiposNotificacion|ntf_id_tipo_notificacion|->|tbl_TiposNotificacion|tno_id|DEL:NO_ACTION
+FK|tbl_PotenciasCargador|FK_PotenciasCargador_UsuarioCreacion|pca_id_usuario_creacion|->|tbl_Usuarios|usr_id|DEL:NO_ACTION
+FK|tbl_PotenciasCargador|FK_PotenciasCargador_UsuarioModificacion|pca_id_usuario_modificacion|->|tbl_Usuarios|usr_id|DEL:NO_ACTION
+FK|tbl_Recordatorios|FK_Recordatorios_CanalesNotificacion|rec_id_canal_notificacion|->|tbl_CanalesNotificacion|cno_id|DEL:NO_ACTION
+FK|tbl_Recordatorios|FK_Recordatorios_EstadosNotificacion|rec_id_estado_notificacion|->|tbl_EstadosNotificacion|eno_id|DEL:NO_ACTION
+FK|tbl_Recordatorios|FK_Recordatorios_Formularios|rec_id_formulario|->|tbl_Formularios|frm_id|DEL:NO_ACTION
+FK|tbl_ReportesDatoIncorrecto|FK_ReportesDatoIncorrecto_EstadosReporte|rdi_id_estado_reporte|->|tbl_EstadosReporte|ere_id|DEL:NO_ACTION
+FK|tbl_ReportesDatoIncorrecto|FK_ReportesDatoIncorrecto_Formularios|rdi_id_formulario|->|tbl_Formularios|frm_id|DEL:NO_ACTION
+FK|tbl_ReportesDatoIncorrecto|FK_ReportesDatoIncorrecto_Usuarios|rdi_id_usuario_resuelve|->|tbl_Usuarios|usr_id|DEL:NO_ACTION
+FK|tbl_SitiosInstalacion|FK_SitiosInstalacion_Ciudades|sit_id_ciudad|->|tbl_Ciudades|ciu_id|DEL:NO_ACTION
+FK|tbl_SitiosInstalacion|FK_SitiosInstalacion_Formularios|sit_id_formulario|->|tbl_Formularios|frm_id|DEL:CASCADE
+FK|tbl_SitiosInstalacion|FK_SitiosInstalacion_Provincias|sit_id_provincia|->|tbl_Provincias|prv_id|DEL:NO_ACTION
+FK|tbl_SitiosInstalacion|FK_SitiosInstalacion_TiposInmueble|sit_id_tipo_inmueble|->|tbl_TiposInmueble|tin_id|DEL:NO_ACTION
+FK|tbl_TextosLegales|FK_TextosLegales_UsuarioCreacion|tle_id_usuario_creacion|->|tbl_Usuarios|usr_id|DEL:NO_ACTION
+FK|tbl_TextosLegales|FK_TextosLegales_UsuarioModificacion|tle_id_usuario_modificacion|->|tbl_Usuarios|usr_id|DEL:NO_ACTION
+FK|tbl_TiposCargador|FK_TiposCargador_MarcasCargador|tca_id_marca_cargador|->|tbl_MarcasCargador|mca_id|DEL:NO_ACTION
+FK|tbl_TiposCargador|FK_TiposCargador_PotenciasCargador|tca_id_potencia_cargador|->|tbl_PotenciasCargador|pca_id|DEL:NO_ACTION
+FK|tbl_TiposCargador|FK_TiposCargador_TiposConector|tca_id_tipo_conector|->|tbl_TiposConector|tcn_id|DEL:NO_ACTION
+FK|tbl_TiposCargador|FK_TiposCargador_TiposFase|tca_id_tipo_fase|->|tbl_TiposFase|tfa_id|DEL:NO_ACTION
+FK|tbl_TiposCargador|FK_TiposCargador_UsuarioCreacion|tca_id_usuario_creacion|->|tbl_Usuarios|usr_id|DEL:NO_ACTION
+FK|tbl_TiposCargador|FK_TiposCargador_UsuarioModificacion|tca_id_usuario_modificacion|->|tbl_Usuarios|usr_id|DEL:NO_ACTION
+FK|tbl_Usuarios|FK_Usuarios_Roles|usr_id_rol|->|tbl_Roles|rol_id|DEL:NO_ACTION
+FK|tbl_Usuarios|FK_Usuarios_UsuarioCreacion|usr_id_usuario_creacion|->|tbl_Usuarios|usr_id|DEL:NO_ACTION
+FK|tbl_Usuarios|FK_Usuarios_UsuarioModificacion|usr_id_usuario_modificacion|->|tbl_Usuarios|usr_id|DEL:NO_ACTION
+FK|tbl_Vehiculos|FK_Vehiculos_Agencias|veh_id_agencia|->|tbl_Agencias|agc_id|DEL:NO_ACTION
+FK|tbl_Vehiculos|FK_Vehiculos_AsesoresComerciales|veh_id_asesor_venta|->|tbl_AsesoresComerciales|ase_id|DEL:NO_ACTION
+FK|tbl_Vehiculos|FK_Vehiculos_Clientes|veh_id_cliente|->|tbl_Clientes|cli_id|DEL:NO_ACTION
+FK|tbl_Vehiculos|FK_Vehiculos_ModelosVehiculo|veh_id_modelo_vehiculo|->|tbl_ModelosVehiculo|mve_id|DEL:NO_ACTION
+FK|tbl_Vehiculos|FK_Vehiculos_TiposCargador|veh_id_tipo_cargador|->|tbl_TiposCargador|tca_id|DEL:NO_ACTION
+FK|tbl_Vehiculos|FK_Vehiculos_UsuarioCreacion|veh_id_usuario_creacion|->|tbl_Usuarios|usr_id|DEL:NO_ACTION
+FK|tbl_Vehiculos|FK_Vehiculos_UsuarioModificacion|veh_id_usuario_modificacion|->|tbl_Usuarios|usr_id|DEL:NO_ACTION
+CK|tbl_AceptacionesLegales|CK_AceptacionesLegales_AceptaMetros|([ale_acepta_metros_adicionales]='N' OR [ale_acepta_metros_adicionales]='S')
+CK|tbl_AceptacionesLegales|CK_AceptacionesLegales_AceptaDatos|([ale_acepta_tratamiento_datos]='N' OR [ale_acepta_tratamiento_datos]='S')
+CK|tbl_Agencias|CK_Agencias_Estado|([agc_estado]='I' OR [agc_estado]='A')
+CK|tbl_AsesoresComerciales|CK_AsesoresComerciales_Estado|([ase_estado]='I' OR [ase_estado]='A')
+CK|tbl_Ciudades|CK_Ciudades_Estado|([ciu_estado]='I' OR [ciu_estado]='A')
+CK|tbl_Clientes|CK_Clientes_Estado|([cli_estado]='I' OR [cli_estado]='A')
+CK|tbl_CondicionesFisicas|CK_CondicionesFisicas_Distancia|([cfi_distancia_estimada_metros]>=(0))
+CK|tbl_DiasFeriados|CK_DiasFeriados_Recurrente|([dfe_es_recurrente_anual]='N' OR [dfe_es_recurrente_anual]='S')
+CK|tbl_DiasFeriados|CK_DiasFeriados_Movil|([dfe_es_movil]='N' OR [dfe_es_movil]='S')
+CK|tbl_EmpresasDistribuidoras|CK_EmpresasDistribuidoras_Estado|([edi_estado]='I' OR [edi_estado]='A')
+CK|tbl_EstadosFormulario|CK_EstadosFormulario_Editable|([efo_editable]='N' OR [efo_editable]='S')
+CK|tbl_EstadosFormulario|CK_EstadosFormulario_Final|([efo_final]='N' OR [efo_final]='S')
+CK|tbl_Fotos|CK_Fotos_TamanoBytes|([fot_tamano_bytes]>(0))
+CK|tbl_FranjasHorarias|CK_FranjasHorarias_Horas|([fho_hora_fin]>[fho_hora_inicio])
+CK|tbl_MarcasCargador|CK_MarcasCargador_Estado|([mca_estado]='I' OR [mca_estado]='A')
+CK|tbl_ModelosVehiculo|CK_ModelosVehiculo_Estado|([mve_estado]='I' OR [mve_estado]='A')
+CK|tbl_ModelosVehiculo|CK_ModelosVehiculo_TipoPropulsion|([mve_tipo_propulsion]=N'PHEV' OR [mve_tipo_propulsion]=N'BEV')
+CK|tbl_Provincias|CK_Provincias_Estado|([prv_estado]='I' OR [prv_estado]='A')
+CK|tbl_SitiosInstalacion|CK_SitiosInstalacion_Latitud|([sit_latitud] IS NULL OR [sit_latitud]>=(-90) AND [sit_latitud]<=(90))
+CK|tbl_SitiosInstalacion|CK_SitiosInstalacion_Longitud|([sit_longitud] IS NULL OR [sit_longitud]>=(-180) AND [sit_longitud]<=(180))
+CK|tbl_SitiosInstalacion|CK_SitiosInstalacion_AceptaAutorizacion|([sit_acepta_autorizacion_copropiedad] IS NULL OR ([sit_acepta_autorizacion_copropiedad]='N' OR [sit_acepta_autorizacion_copropiedad]='S'))
+CK|tbl_SitiosInstalacion|CK_SitiosInstalacion_OtroTexto|([sit_id_tipo_inmueble]<>(4) OR [sit_tipo_inmueble_otro_texto] IS NOT NULL)
+CK|tbl_TextosLegales|CK_TextosLegales_Estado|([tle_estado]='I' OR [tle_estado]='A')
+CK|tbl_TextosLegales|CK_TextosLegales_Tipo|([tle_tipo_texto]=N'TratamientoDatos' OR [tle_tipo_texto]=N'MetrosAdicionales')
+CK|tbl_TiposCargador|CK_TiposCargador_Estado|([tca_estado]='I' OR [tca_estado]='A')
+CK|tbl_TiposFoto|CK_TiposFoto_Seccion|([tfo_seccion_asociada]=N'Legal' OR [tfo_seccion_asociada]=N'Fisica' OR [tfo_seccion_asociada]=N'Electrica')
+CK|tbl_TiposFoto|CK_TiposFoto_Obligatoria|([tfo_obligatoria]='N' OR [tfo_obligatoria]='S')
+CK|tbl_TiposInmueble|CK_TiposInmueble_ReqAutorizacion|([tin_requiere_autorizacion_copropiedad]='N' OR [tin_requiere_autorizacion_copropiedad]='S')
+CK|tbl_TiposInmueble|CK_TiposInmueble_PermiteTexto|([tin_permite_texto_libre]='N' OR [tin_permite_texto_libre]='S')
+CK|tbl_Usuarios|CK_Usuarios_Estado|([usr_estado]='I' OR [usr_estado]='A')
+CK|tbl_Vehiculos|CK_Vehiculos_Estado|([veh_estado]='I' OR [veh_estado]='A')

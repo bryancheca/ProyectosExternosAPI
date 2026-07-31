@@ -1,0 +1,150 @@
+﻿Roles|1|Administrador
+Roles|2|AsesorComercial
+TiposDocumentoIdentidad|1|Cédula
+TiposDocumentoIdentidad|2|RUC
+TiposDocumentoIdentidad|3|Pasaporte
+TiposInmueble|1|Casa individual|reqAut=N|txtLibre=N
+TiposInmueble|2|Departamento en conjunto/copropiedad|reqAut=S|txtLibre=N
+TiposInmueble|3|Departamento en edificio|reqAut=S|txtLibre=N
+TiposInmueble|4|Otro|reqAut=N|txtLibre=S
+TiposParqueo|1|Interior cubierto
+TiposParqueo|2|Exterior cubierto
+TiposParqueo|3|Exterior descubierto
+TiposFoto|1|Tablero eléctrico principal abierto|Electrica|max=2|oblig=S
+TiposFoto|2|Medidor|Electrica|max=2|oblig=S
+TiposFoto|3|Punto donde se ubicaría el cargador|Fisica|max=2|oblig=S
+TiposFoto|4|Vista general del parqueo/garaje|Fisica|max=2|oblig=S
+TiposFoto|5|Recorrido aproximado del cableado|Fisica|max=2|oblig=S
+TiposFoto|6|Autorización de administración/copropiedad|Legal|max=1|oblig=N
+DiasSemana|1|Lunes
+DiasSemana|2|Martes
+DiasSemana|3|Miércoles
+DiasSemana|4|Jueves
+DiasSemana|5|Viernes
+DiasSemana|6|Sábado
+DiasSemana|7|Domingo
+FranjasHorarias|1|Mañana|08:00:00-13:00:00
+FranjasHorarias|2|Tarde|13:00:00-18:00:00
+EstadosFormulario|1|Pendiente|orden=1|edit=S|final=N
+EstadosFormulario|2|En Progreso|orden=2|edit=S|final=N
+EstadosFormulario|3|Bloqueado|orden=3|edit=N|final=N
+EstadosFormulario|4|Completo|orden=4|edit=N|final=S
+EstadosFormulario|5|Solo Lectura|orden=5|edit=N|final=S
+EstadosReporte|1|Pendiente
+EstadosReporte|2|Resuelto
+TiposNotificacion|1|Reporte de dato incorrecto
+TiposNotificacion|2|Dato corregido / enlace reenviado
+TiposNotificacion|3|Formulario completo
+TiposNotificacion|4|Recordatorio de formulario incompleto
+CanalesNotificacion|1|WhatsApp
+CanalesNotificacion|2|Correo electrónico
+CanalesNotificacion|3|SMS
+EstadosNotificacion|1|Pendiente
+EstadosNotificacion|2|Enviado
+EstadosNotificacion|3|Fallido
+EstadosNotificacion|4|Leído
+TiposConector|1|Type 1 (SAE J1772)
+TiposConector|2|Type 2 (Mennekes)
+TiposConector|3|GB/T
+TiposFase|1|Monofásico
+TiposFase|2|Trifásico
+PotenciasCargador|1|7.40|7.4 kW
+PotenciasCargador|2|11.00|11 kW
+PotenciasCargador|3|22.00|22 kW
+MarcasCargador|1|BYD
+MarcasCargador|2|Wallbox
+MarcasCargador|3|ABB
+MarcasCargador|4|Schneider Electric
+MarcasCargador|5|Delta Electronics
+TiposCargador|1|BYD Home Charger 7.4kW Monofásico Type 2
+TiposCargador|2|Wallbox Pulsar Plus 11kW Trifásico Type 2
+TiposCargador|3|ABB Terra AC 22kW Trifásico Type 2
+TiposCargador|4|Schneider EVlink Home 7.4kW Monofásico Type 2
+TiposCargador|5|Delta AC Mini Plus 11kW Trifásico Type 2
+TiposCargador|6|Wallbox Pulsar Plus 7.4kW Monofásico Type 2
+ModelosVehiculo|1|Dolphin Mini|Hatchback|BEV
+ModelosVehiculo|2|Dolphin|Hatchback|BEV
+ModelosVehiculo|3|Yuan Plus (Atto 3)|SUV|BEV
+ModelosVehiculo|4|Song Plus DM-i|SUV|PHEV
+ModelosVehiculo|5|Song Pro DM-i|SUV|PHEV
+ModelosVehiculo|6|Han EV|Sedán|BEV
+ModelosVehiculo|7|Tang EV|SUV|BEV
+ModelosVehiculo|8|Seal|Sedán|BEV
+ModelosVehiculo|9|Seal U|SUV|BEV
+ModelosVehiculo|10|Shark|Pickup|PHEV
+Provincias|1|Azuay
+Provincias|2|Bolívar
+Provincias|3|Cañar
+Provincias|4|Carchi
+Provincias|5|Chimborazo
+Provincias|6|Cotopaxi
+Provincias|7|El Oro
+Provincias|8|Esmeraldas
+Provincias|9|Galápagos
+Provincias|10|Guayas
+Provincias|11|Imbabura
+Provincias|12|Loja
+Provincias|13|Los Ríos
+Provincias|14|Manabí
+Provincias|15|Morona Santiago
+Provincias|16|Napo
+Provincias|17|Orellana
+Provincias|18|Pastaza
+Provincias|19|Pichincha
+Provincias|20|Santa Elena
+Provincias|21|Santo Domingo de los Tsáchilas
+Provincias|22|Sucumbíos
+Provincias|23|Tungurahua
+Provincias|24|Zamora Chinchipe
+Ciudades|1|prv=19|Quito
+Ciudades|2|prv=19|Cayambe
+Ciudades|3|prv=19|Sangolquí
+Ciudades|4|prv=19|Machachi
+Ciudades|5|prv=10|Guayaquil
+Ciudades|6|prv=10|Samborondón
+Ciudades|7|prv=10|Durán
+Ciudades|8|prv=10|Daule
+Ciudades|9|prv=1|Cuenca
+Ciudades|10|prv=1|Gualaceo
+Ciudades|11|prv=14|Manta
+Ciudades|12|prv=14|Portoviejo
+Ciudades|13|prv=14|Chone
+Ciudades|14|prv=23|Ambato
+Ciudades|15|prv=23|Baños de Agua Santa
+Ciudades|16|prv=11|Ibarra
+Ciudades|17|prv=11|Otavalo
+Ciudades|18|prv=12|Loja
+Ciudades|19|prv=7|Machala
+Ciudades|20|prv=7|Huaquillas
+Ciudades|21|prv=21|Santo Domingo
+Ciudades|22|prv=6|Latacunga
+EmpresasDistribuidoras|1|prv=19|Empresa Eléctrica Quito (EEQ)
+EmpresasDistribuidoras|2|prv=10|CNEL EP - Unidad de Negocio Guayas-Los Ríos
+EmpresasDistribuidoras|3|prv=14|CNEL EP - Unidad de Negocio Manabí
+EmpresasDistribuidoras|4|prv=21|CNEL EP - Unidad de Negocio Santo Domingo
+EmpresasDistribuidoras|5|prv=23|Empresa Eléctrica Ambato Regional Centro Norte (EEASA)
+EmpresasDistribuidoras|6|prv=1|Empresa Eléctrica Regional Centrosur (CENTROSUR)
+EmpresasDistribuidoras|7|prv=11|Empresa Eléctrica Regional Norte (EMELNORTE)
+EmpresasDistribuidoras|8|prv=7|Empresa Eléctrica Regional El Oro (EMELORO)
+Agencias|1|Agencia BYD Quito Norte
+Agencias|2|Agencia BYD Guayaquil
+Agencias|3|Agencia BYD Cuenca
+Agencias|4|Agencia BYD Ambato
+TextosLegales|1|MetrosAdicionales|v1|desde=2026-01-01
+TextosLegales|2|TratamientoDatos|v1|desde=2026-01-01
+DiasFeriados|1|2026-01-01|Año Nuevo|rec=S|mov=N
+DiasFeriados|2|2026-02-16|Carnaval (lunes)|rec=N|mov=S
+DiasFeriados|3|2026-02-17|Carnaval (martes)|rec=N|mov=S
+DiasFeriados|4|2026-04-03|Viernes Santo|rec=N|mov=S
+DiasFeriados|5|2026-05-01|Día del Trabajo|rec=S|mov=N
+DiasFeriados|6|2026-05-24|Batalla de Pichincha|rec=S|mov=N
+DiasFeriados|7|2026-08-10|Primer Grito de Independencia|rec=S|mov=N
+DiasFeriados|8|2026-10-09|Independencia de Guayaquil|rec=S|mov=N
+DiasFeriados|9|2026-11-02|Día de los Difuntos|rec=S|mov=N
+DiasFeriados|10|2026-11-03|Independencia de Cuenca|rec=S|mov=N
+DiasFeriados|11|2026-12-25|Navidad|rec=S|mov=N
+Usuarios|1|rol=2|mfernandez|A
+AsesoresComerciales|1|María Fernández|mfernandez@pulsenenergy.com
+Clientes|1|1712345678|Carlos Andrade Salazar
+Vehiculos|1|LGXCE4CC9RY123456|entrega=2026-09-15
+Formularios|1|DEEC1FE6-E3F5-4EBB-B4CA-3F324DA9E8F0|estado=2
